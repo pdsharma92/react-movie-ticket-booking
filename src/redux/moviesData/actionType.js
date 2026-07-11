@@ -1,0 +1,1 @@
+export const LATEST_MOVIES = 'LATEST_MOVIES';
